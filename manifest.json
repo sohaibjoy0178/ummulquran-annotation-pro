@@ -4,18 +4,26 @@
   "name": "UmmulQuran Annotation Pro",
   "short_name": "UmmulQuran",
   "description": "Professional screen annotation and AI whiteboard tool for disseminating Quranic wisdom.",
+  "lang": "en",
+  "dir": "ltr",
+  "scope": "./",
   "start_url": "./index.html",
   "display": "standalone",
-  "display_override": ["window-controls-overlay", "minimal-ui"],
+  "display_override": ["window-controls-overlay", "tabbed", "minimal-ui"],
   "background_color": "#111827",
   "theme_color": "#f59e0b",
   "orientation": "any",
   "categories": ["productivity", "education", "utilities"],
   "iarc_rating_id": "",
+  "prefer_related_applications": false,
+  "related_applications": [],
+  "launch_handler": {
+    "client_mode": "focus-existing"
+  },
   "icons": [
     {
       "src": "icon.png",
-      "sizes": "192x192",
+      "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
@@ -45,8 +53,29 @@
   "shortcuts": [
     {
       "name": "New Drawing",
-      "url": "/?action=new",
-      "icons": [{ "src": "icon.png", "sizes": "192x192" }]
+      "url": "./index.html?action=new",
+      "description": "Open a fresh annotation canvas",
+      "icons": [{ "src": "icon.png", "sizes": "512x512" }]
     }
-  ]
+  ],
+  "share_target": {
+    "action": "./index.html",
+    "method": "GET",
+    "params": {
+      "title": "title",
+      "text": "text",
+      "url": "url"
+    }
+  },
+  "file_handlers": [
+    {
+      "action": "./index.html",
+      "accept": {
+        "image/*": [".png", ".jpg", ".jpeg"]
+      }
+    }
+  ],
+  "edge_side_panel": {
+    "preferred_width": 480
+  }
 }
