@@ -56,7 +56,8 @@
   <script>
     if ('serviceWorker' in navigator) {
       window.addEventListener('load', () => {
-        navigator.serviceWorker.register('/sw.js').then(reg => {
+        // Using relative path './sw.js' instead of '/sw.js' for GitHub Pages sub-directory support
+        navigator.serviceWorker.register('./sw.js').then(reg => {
           console.log('SW registered:', reg);
         }).catch(err => {
           console.log('SW registration failed:', err);

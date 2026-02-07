@@ -1,13 +1,13 @@
 
 const CACHE_NAME = 'ummulquran-v1';
 const ASSETS = [
-  '/',
-  '/index.html',
-  '/manifest.json',
-  '/index.tsx',
-  '/App.tsx',
-  '/types.ts',
-  '/icon.png'
+  './',
+  './index.html',
+  './manifest.json',
+  './index.tsx',
+  './App.tsx',
+  './types.ts',
+  './icon.png'
 ];
 
 self.addEventListener('install', (event) => {
