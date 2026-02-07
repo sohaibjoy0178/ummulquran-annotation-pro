@@ -1,0 +1,7 @@
+{
+  "name": "UmmulQuran Annotation Pro",
+  "description": "A professional-grade screen annotation and whiteboard tool for UmmulQuran. Features advanced drawing tools, shapes, text, and AI-powered insights.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
